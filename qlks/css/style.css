@@ -1,0 +1,445 @@
+/* =======================
+   PHẦN DÙNG CHUNG TOÀN TRANG
+========================== */
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #f4f4f4;
+}
+html, body {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex: 1;
+}
+
+header, footer {
+  background-color: #002244;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  background-color: #003366;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+button {
+  background-color: #003366;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.login-container button {
+  margin-top: 25px;
+  padding: 16px;
+  background-color: #003366;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+}
+
+.login-container button:hover {
+  background-color: #005599;
+}
+
+/* =======================
+   STYLE CHO TRANG INDEX + PHONG
+========================== */
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+  background-color: #ffffff;
+  flex-wrap: wrap;
+}
+
+.filters input,
+.filters select {
+  padding: 12px 16px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  min-width: 180px;
+}
+
+.filters button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  background-color: #003366;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.filters button:hover {
+  background-color: #005599;
+}
+
+
+.room-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.room-card {
+  width: calc(33.333% - 20px);
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.room-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.room-info {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: space-between;
+}
+
+.room-card h3 {
+  margin: 0;
+}
+
+.room-card p {
+  color: #555;
+  margin: 10px 0;
+}
+
+.room-card .price {
+  color: #d19b00;
+  font-weight: bold;
+}
+
+.room-card button,
+.room-card a.select-button {
+  padding: 10px;
+  margin-top: 20px;
+  text-decoration: none;
+  display: inline-block;
+  background-color: #003366;
+  color: white;
+  border-radius: 4px;
+}
+
+.xem-them-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.xem-them-btn {
+  padding: 12px 24px;
+  font-size: 1.2rem;
+  background-color: #003366;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.xem-them-btn:hover {
+  background-color: #005599;
+}
+
+
+/* =======================
+   STYLE CHO TRANG LIÊN HỆ
+========================== */
+
+.container {
+  max-width: 600px;
+  background: white;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+input,
+textarea,
+select {
+  margin-top: 5px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  resize: vertical;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+.contact-info {
+  margin-top: 30px;
+  text-align: center;
+  color: #333;
+}
+
+.contact-info p {
+  margin: 5px 0;
+}
+
+
+/* =======================
+   STYLE CHO TRANG TIỆN ÍCH
+========================== */
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+ .amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.amenity-item {
+  background-color: #e7f0ff;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.amenity-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.amenity-icon {
+  font-size: 48px;
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.amenity-name {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #002244;
+}
+
+.amenity-desc {
+  font-size: 14px;
+  color: #555;
+}
+
+
+/* =======================
+   STYLE CHO TRANG ĐẶT PHÒNG
+========================== */
+
+.room-info {
+  background: #e6f0ff;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+main form input,
+main form select {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+/* =======================
+   STYLE CHO TRANG ĐĂNG NHẬP
+========================== */
+
+.login-container {
+  max-width: 400px;
+  background: white;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.login-container h2 {
+  text-align: center;
+  color: #002244;
+}
+
+.register-link {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.register-link a {
+  color: #003366;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+/* =======================
+   STYLE CHO THÔNG TIN ĐĂT PHÒNG
+========================== */
+#booking-history {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.booking-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}  
+
+/* =======================
+   STYLE CHO TRANG ADMIN
+========================== */
+
+.admin-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.admin-container h2 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+.admin-section {
+  margin-bottom: 40px;
+  overflow-x: auto; /* Cho phép cuộn ngang nếu bảng quá rộng */
+}
+
+.admin-section table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.admin-section th,
+.admin-section td {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.admin-section th {
+  background-color: #003366;
+  color: white;
+  font-weight: bold;
+}
+
+.admin-section tr:nth-child(even) {
+  background-color: #f8f8f8;
+}
+
+.admin-section tr:hover {
+  background-color: #f1f1f1;
+}
+
+.admin-section button {
+  background-color: #0056b3;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9em;
+  margin-right: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.admin-section button:hover {
+  background-color: #003d82;
+}
+
+.admin-section button:last-child {
+  margin-right: 0;
+}
+
+.admin-section button.delete {
+  background-color: #dc3545;
+}
+
+.admin-section button.delete:hover {
+  background-color: #c82333;
+}
